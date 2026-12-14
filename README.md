@@ -63,3 +63,26 @@ Load the package before running the analysis:
 ```r
 library(tidyverse)
 ```
+
+## How to run
+
+1. Clone or download the Group 91 GitHub repository.
+2. Open the downloaded project folder in RStudio.
+3. Install the tidyverse package if needed:
+
+   `install.packages("tidyverse")`
+
+4. Open `Code.R` in RStudio.
+5. Make sure `smartphone_cleaned_v5 2.csv` is in the same folder as `Code.R`.
+6. Click **Source** to run the analysis.
+7. The boxplot, histogram and Welch's independent two-sample t-test results are generated.
+
+## Files
+
+- `Code.R` – main R script: loads the dataset, selects the 5G connectivity and rating variables, removes missing values, creates visualisations and performs Welch's independent two-sample t-test.
+- `smartphone_cleaned_v5 2.csv` – cleaned Smartphone Models Dataset (ds092) from Kaggle.
+- `boxplot.png` – boxplot comparing ratings of 5G and non-5G smartphones.
+- `Histogram.png` – histogram showing the distribution of smartphone ratings.
+- `README.md` – project overview, research question, dataset information, methodology and instructions for running the analysis.
+
+  
