@@ -1,5 +1,9 @@
--##Group91
--**Team Research and Development Project (7COM1079), University of Hertfordshire
+# Group 91 – Smartphone Data Analysis
+
+### Team Research and Development Project (7COM1079)
+**University of Hertfordshire**
+
+**Dataset:** ds092 – Smartphone Models Dataset
  Dataset
 
 - **Dataset ID:** ds092 – Smartphone Models Dataset
