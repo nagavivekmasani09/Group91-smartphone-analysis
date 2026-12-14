@@ -46,3 +46,20 @@ The research question investigates whether smartphones with 5G connectivity rece
 The analysis uses the ds092 Smartphone Models Dataset, containing 980 smartphone records from 46 different brands. Records with missing rating values are excluded before conducting the statistical analysis.
 
 The research question focuses on the relationship between 5G connectivity and average smartphone ratings.
+
+## Requirements
+
+- R (RStudio recommended)
+- tidyverse package
+
+Install the tidyverse package in R using:
+
+```r
+install.packages("tidyverse")
+```
+
+Load the package before running the analysis:
+
+```r
+library(tidyverse)
+```
