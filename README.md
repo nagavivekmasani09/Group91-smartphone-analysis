@@ -1,2 +1,29 @@
-# Group91-smartphone-analysis
-Group 91 smartphone ratings analysis
+Group91
+Team Research and Development Project (7COM1079), University of Hertfordshire
+ Dataset
+
+- **Dataset ID:** ds092 – Smartphone Models Dataset
+- **Source:** Kaggle
+- **Publisher:** Abdurrahman22224
+- **Dataset link:** https://www.kaggle.com/datasets/abdurrahman22224/smartphone-new-data
+- **Data file used:** `smartphone_cleaned_v5.csv`
+- **Number of records:** 980
+- **Number of columns:** 25
+
+The dataset contains smartphone specifications, features, prices and user ratings. It is used to explore smartphone characteristics and investigate whether 5G support is associated with differences in user ratings.
+
+**Main variables used in our analysis:**
+
+- `has_5g` – indicates whether a smartphone supports 5G.
+- `rating` – represents the smartphone's user rating.
+
+The dataset was cleaned and prepared before conducting statistical analysis and visualisation in R. There are 101 missing values in the `rating` column, which are excluded from the rating comparison.
+
+**Analysis methodology:**
+
+- **Independent variable:** `has_5g` (5G and non-5G).
+- **Dependent variable:** `rating`.
+- **Statistical test:** Welch's independent two-sample t-test.
+- **Visualisations:** Boxplot and histogram.
+
+The analysis investigates whether smartphones with 5G support have significantly different user ratings compared with smartphones without 5G support.
