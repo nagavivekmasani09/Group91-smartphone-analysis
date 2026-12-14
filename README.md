@@ -85,4 +85,13 @@ library(tidyverse)
 - `Histogram.png` – histogram showing the distribution of smartphone ratings.
 - `README.md` – project overview, research question, dataset information, methodology and instructions for running the analysis.
 
-  
+
+
+
+  ## Team members
+
+1. Nervigna Kukkamudi – 25026143
+2. Purna Tellagorla – 24164516
+3. Rakesh Pidaparthi – 24167500
+4. Pavan Kumar Lagadapati – 25050197
+5. Masani Naga Vivek – 25051040
