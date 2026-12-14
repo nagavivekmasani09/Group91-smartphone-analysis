@@ -1,5 +1,5 @@
-Group91
-Team Research and Development Project (7COM1079), University of Hertfordshire
+##Group91
+**Team Research and Development Project (7COM1079), University of Hertfordshire
  Dataset
 
 - **Dataset ID:** ds092 – Smartphone Models Dataset
@@ -27,3 +27,18 @@ The dataset was cleaned and prepared before conducting statistical analysis and 
 - **Visualisations:** Boxplot and histogram.
 
 The analysis investigates whether smartphones with 5G support have significantly different user ratings compared with smartphones without 5G support.
+
+
+## Research question
+
+Is there a difference in the mean rating of smartphones depending on whether they have 5G connectivity (Yes or No)?
+
+- **Dependent variable:** `rating` (numerical smartphone rating)
+- **Independent variable:** `has_5g` (Yes/No)
+- **Test:** Welch's independent two-sample t-test.
+
+The research question investigates whether smartphones with 5G connectivity receive significantly different average ratings compared with smartphones without 5G connectivity.
+
+The analysis uses the ds092 Smartphone Models Dataset, containing 980 smartphone records from 46 different brands. Records with missing rating values are excluded before conducting the statistical analysis.
+
+The research question focuses on the relationship between 5G connectivity and average smartphone ratings.
