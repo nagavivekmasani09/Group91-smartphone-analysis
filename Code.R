@@ -1,7 +1,7 @@
 library(tidyverse)
-d <- read.csv("smartphone_cleaned_v5.csv")
-d1 <- select(d, has_5g, rating)
-d1 <- na.omit(d1)
+d<- read.csv("smartphone_cleaned_v5.csv")
+d1<- select(d, has_5g, rating)
+d1<- na.omit(d1)
 boxplot(rating ~ has_5g,
         data = d1,
         main = "Ratings of 5G and Non-5G Smartphones",
