@@ -6,7 +6,7 @@
 **Dataset:** ds092 – Smartphone Models Dataset
  Dataset
 
-- **Dataset ID:** ds092 – Smartphone Models Dataset
+- **Dataset ID:** ds147 – Smartphone Models Dataset
 - **Source:** Kaggle
 - **Publisher:** Abdurrahman22224
 - **Dataset link:** https://www.kaggle.com/datasets/abdurrahman22224/smartphone-new-data
