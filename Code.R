@@ -19,5 +19,5 @@ curve(dnorm(x, mean = m, sd = s),
       add = TRUE,
       col = "red",
       lwd = 2)
-result <- t.test(rating ~ has_5g,data = d1,var.equal = FALSE)
+result<- t.test(rating ~ has_5g,data = d1,var.equal = FALSE)
 result
