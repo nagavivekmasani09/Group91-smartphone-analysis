@@ -8,8 +8,8 @@ boxplot(rating ~ has_5g,
         xlab = "5G Connectivity",
         ylab = "Smartphone Rating",
         col = c("lightblue", "lightgreen"))
-m <- mean(d1$rating)
-s <- sd(d1$rating)
+m<- mean(d1$rating)
+s<- sd(d1$rating)
 hist(d1$rating,
      probability = TRUE,
      main = "Distribution of Smartphone Ratings",
